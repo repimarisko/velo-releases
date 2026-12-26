@@ -1,0 +1,13 @@
+{
+  "app": "VELO",
+  "version": "0.1.0",
+  "tag": "v0.1.0",
+  "published_at": "2026-12-26T02:55:01Z",
+  "platform": "macos",
+  "arch": "arm64",
+  "min_macos": "13.0",
+  "dmg_name": "VELO-0.1.0-arm64.dmg",
+  "download_url": "https://github.com/repimarisko/velo-releases/releases/download/v0.1.0/VELO-0.1.0-arm64.dmg",
+  "sha256": "012130e685301fef62616a44ba60428806bceb47db18072f67cfab47174a1494",
+  "release_url": "https://github.com/repimarisko/velo-releases/releases/tag/v0.1.0"
+}
