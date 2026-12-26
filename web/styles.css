@@ -197,7 +197,31 @@ code {
   display: flex;
   flex-wrap: wrap;
   gap: 12px;
-  margin-bottom: 24px;
+  margin-bottom: 18px;
+}
+
+.cli-hero-box {
+  background: var(--surface);
+  border: 1px solid var(--hairline);
+  border-radius: var(--radius);
+  padding: 12px 14px;
+  margin-bottom: 18px;
+}
+
+.cli-hero-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  font-size: 10.5px;
+  letter-spacing: 0.08em;
+  color: var(--titanium-warm);
+  margin-bottom: 8px;
+}
+
+.cli-hero-meta {
+  color: var(--text-muted);
 }
 
 .btn {
@@ -669,6 +693,27 @@ h2 {
   border: 1px solid var(--hairline);
   border-radius: var(--radius);
   padding: 24px;
+}
+
+.install-card-featured {
+  border-color: var(--hairline-strong);
+}
+
+.install-footnote {
+  margin-top: 12px !important;
+  margin-bottom: 0 !important;
+  font-size: 11px !important;
+  color: var(--text-muted) !important;
+}
+
+.install-footnote a {
+  color: var(--text-primary);
+  text-decoration: none;
+  border-bottom: 1px solid var(--hairline-strong);
+}
+
+.install-footnote a:hover {
+  border-bottom-color: var(--platinum);
 }
 
 .step-num {

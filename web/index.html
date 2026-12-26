@@ -53,6 +53,17 @@
           </a>
         </div>
 
+        <div class="cli-hero-box" aria-label="One-line terminal installer">
+          <div class="cli-hero-head mono">
+            <span>CLI QUICK INSTALL · MACOS ARM64</span>
+            <span class="cli-hero-meta">AUTO SHA-256 · AUTO GATEKEEPER</span>
+          </div>
+          <div class="code-box mono">
+            <code id="cli-install-cmd">curl -fsSL https://velo-player-vert.vercel.app/install.sh | bash</code>
+            <button type="button" class="copy-inline mono" data-copy-target="cli-install-cmd">COPY</button>
+          </div>
+        </div>
+
         <div class="telemetry-strip mono" aria-label="Release metadata">
           <div class="strip-cell">
             <span class="strip-k">VERSION</span>
@@ -229,22 +240,30 @@
       </div>
 
       <div class="install-grid">
-        <div class="install-card">
-          <div class="step-num mono">STEP 01</div>
-          <h3>Mount DMG &amp; copy to Applications</h3>
+        <div class="install-card install-card-featured">
+          <div class="step-num mono">OPTION A · RECOMMENDED CLI</div>
+          <h3>One-line Terminal Install</h3>
           <p>
-            Download <code>VELO-*-arm64.dmg</code>, open it, and drag <strong>VELO.app</strong> into
-            your <code>/Applications</code> folder. All <code>libmpv</code> frameworks are self-contained.
+            Automatically downloads the latest Apple Silicon DMG, verifies its <strong>SHA-256</strong>
+            digest, installs <code>VELO.app</code> into <code>/Applications</code>, clears macOS
+            Gatekeeper quarantine, and links the <code>velo</code> CLI when writable.
+          </p>
+          <div class="code-box mono">
+            <code id="cli-install-cmd-2">curl -fsSL https://velo-player-vert.vercel.app/install.sh | bash</code>
+            <button type="button" class="copy-inline mono" data-copy-target="cli-install-cmd-2">COPY</button>
+          </div>
+          <p class="install-footnote mono">
+            Inspect script first: <a id="inspect-script-link" href="install.sh" target="_blank" rel="noopener noreferrer">install.sh ↗</a>
           </p>
         </div>
 
         <div class="install-card">
-          <div class="step-num mono">STEP 02</div>
-          <h3>Approve first launch (Gatekeeper)</h3>
+          <div class="step-num mono">OPTION B · MANUAL DMG</div>
+          <h3>Drag &amp; Drop + Gatekeeper Approval</h3>
           <p>
-            VELO is distributed as free open-source software (GPL-3.0) with ad-hoc Apple Silicon signing
-            and without paid Apple notarization. On first launch, either run the command below or open
-            <strong>System Settings → Privacy &amp; Security → Open Anyway</strong>.
+            Download <code>VELO-*-arm64.dmg</code>, drag <strong>VELO.app</strong> into
+            <code>/Applications</code>, then approve the ad-hoc signed open-source build on first launch
+            (or via <strong>System Settings → Privacy &amp; Security → Open Anyway</strong>):
           </p>
           <div class="code-box mono">
             <code id="gatekeeper-cmd">xattr -cr /Applications/VELO.app &amp;&amp; open /Applications/VELO.app</code>

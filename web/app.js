@@ -136,6 +136,24 @@
     }, 300);
   }
 
+  function initCliInstallCommand() {
+    const isHttp = window.location.protocol === "http:" || window.location.protocol === "https:";
+    const base = isHttp
+      ? new URL("./", window.location.href).href.replace(/\/+$/, "")
+      : "https://velo-player-vert.vercel.app";
+    const scriptUrl = `${base}/install.sh`;
+    const cmd = `curl -fsSL ${scriptUrl} | bash`;
+
+    ["cli-install-cmd", "cli-install-cmd-2"].forEach((id) => {
+      const el = document.getElementById(id);
+      if (el) el.textContent = cmd;
+    });
+    const inspectLink = document.getElementById("inspect-script-link");
+    if (inspectLink) {
+      inspectLink.href = scriptUrl;
+    }
+  }
+
   function initCopyButtons() {
     document.querySelectorAll("[data-copy-target]").forEach((btn) => {
       btn.addEventListener("click", () => {
@@ -286,6 +304,7 @@
 
   document.addEventListener("DOMContentLoaded", () => {
     initInteractivePreview();
+    initCliInstallCommand();
     initCopyButtons();
     hydrateReleases();
   });
